@@ -8,6 +8,7 @@ This directory contains product documentation for the Predictive Audience Lab co
 - `mvp-ia.md` — MVP information architecture and screen flow (input/result)
 - `api-contract.md` — Contract-first API spec for MVP endpoints and payloads
 - `ab-reliability-protocol.md` — A/B reliability validation protocol vs generic LLM baseline
+- `cost-optimization-playbook.md` — cost-minimized architecture and operations playbook
 
 ## Context
 The product predicts likely user reactions to in-progress products/content before release using target-user inputs, persona retrieval, and LLM simulation outputs (virtual interviews, SWOT, and validation checklists).
