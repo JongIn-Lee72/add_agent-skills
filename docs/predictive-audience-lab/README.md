@@ -3,6 +3,8 @@
 This directory contains product documentation for the Predictive Audience Lab concept discussed in-session.
 
 ## Contents
+
+> Maintainer note: keep this list sorted by filename to reduce merge conflicts.
 - `PRD.md` — Product Requirements Document (scope, users, workflows, architecture, metrics, and MVP plan)
 - `implementation-plan.md` — phased execution plan with acceptance criteria
 - `mvp-ia.md` — MVP information architecture and screen flow (input/result)
